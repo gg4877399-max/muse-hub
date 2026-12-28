@@ -31,3 +31,10 @@
 ## إصدار أندرويد المدعوم
 
 يعمل Muse Hub على **أندرويد 7.0 فما فوق**.
+
+## Screenshots
+
+![Muse Hub home](home-1.3.1.png)
+
+![Muse Hub home screen](muse-hub-home-1.3.1.png)
+
