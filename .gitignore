@@ -1,0 +1,7 @@
+build/
+dist/
+release.keystore
+keystore.properties
+*.keystore
+*.jks
+local.properties

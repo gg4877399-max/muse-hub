@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- مربع خلفي سماوي: النسخة الأصلية -->
+    <path android:fillColor="#22C7D6" android:fillAlpha="0.92"
+        android:pathData="M40,25h20a13,13 0,0 1,13 13v20a13,13 0,0 1,-13 13H40a13,13 0,0 1,-13 -13V38a13,13 0,0 1,13 -13z"/>
+    <!-- مربع أمامي بنفسجي: النسخة المستنسخة -->
+    <path android:fillColor="#7C6CFF"
+        android:pathData="M50,39h20a13,13 0,0 1,13 13v20a13,13 0,0 1,-13 13H50a13,13 0,0 1,-13 -13V52a13,13 0,0 1,13 -13z"/>
+    <!-- حد فاصل أبيض ناعم بين المربعين -->
+    <path android:strokeColor="#FFFFFF" android:strokeAlpha="0.35"
+        android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M50,39h20a13,13 0,0 1,13 13v20a13,13 0,0 1,-13 13H50a13,13 0,0 1,-13 -13V52a13,13 0,0 1,13 -13z"/>
+    <!-- نقطتان توأم بيضاوان على المربع الأمامي -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M52,55a6.5,6.5 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#BFF3F8"
+        android:pathData="M68,55a6.5,6.5 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#7C6CFF"
+        android:pathData="M52,58.5a3,3 0,1 1,-0.1 0zM68,58.5a3,3 0,1 1,-0.1 0z"/>
+    <!-- ابتسامة صغيرة تحت النقطتين -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M53,70q7,6 14,0"/>
+    <!-- نجمة صغيرة أعلى اليمين -->
+    <path android:fillColor="#FFD166"
+        android:pathData="M86,20l2.2,5.3L93.5,27.5l-5.3,2.2L86,35l-2.2,-5.3L78.5,27.5l5.3,-2.2z"/>
+</vector>
